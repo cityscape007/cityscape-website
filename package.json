@@ -2,6 +2,7 @@
 	"name": "nft-restaurant-frontend",
 	"version": "1.0.0",
 	"private": true,
+	"overrides": { "formsy-react": "2.3.2" },
 	"dependencies": {
 		"@caranmegil/react-google-login": "^6.0.7",
 		"@date-io/date-fns": "^2.16.0",
