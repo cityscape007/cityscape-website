@@ -23,7 +23,7 @@ em{color:var(--gold2);font-style:italic}
 .burger i{position:absolute;left:0;right:0;height:2px;background:var(--ink)}
 .burger i:first-child{top:6px}.burger i:last-child{top:16px}
 .hero{min-height:100vh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:linear-gradient(rgba(11,10,9,.55),rgba(11,10,9,.88)),url('/Members room/12 floor image/1.jpeg') center/cover;transform:scale(1.08);animation:zoom 22s ease-in-out infinite alternate}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(rgba(11,10,9,.55),rgba(11,10,9,.88)),url('/Members room/12 floor image/12.jpeg') center/cover;transform:scale(1.08);animation:zoom 22s ease-in-out infinite alternate}
 @keyframes zoom{to{transform:scale(1.2)}}
 .hero-in{position:relative;padding:120px 24px 80px;max-width:900px}
 .hero h1{font-size:clamp(3.4rem,10vw,8rem);letter-spacing:.01em}
